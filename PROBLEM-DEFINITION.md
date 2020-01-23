@@ -32,19 +32,19 @@
 ### 8. What should be the working duration of the robot?
 * The robot should work for at least 2hrs.
 
-_## OBJECTIVES_
+## _OBJECTIVES_
 * Automatic detection of coins.
 * Portable.
 * Attached to board.
 * Work on battery.
 * It should be user-friendly.
 
-**## Constraints**
+## **Constraints**
 * It should work at least for 2hrs
 * The cost should be less than Rs 4,000.
 * It should be of height 2 feet.
 
-_**## Functions**_
+## _**Functions**_
 * It should be movable.
 * It should hold the striker.
 * It should control the force and direction.
