@@ -28,10 +28,16 @@
 
 This is a project made by a group of students in Singapore. This is a special type of robot which has a resemblance to a human being. This robot uses deep learning and artificial intelligence.
 
-2. A carrom robot guided by laser 
+2. A carrom robot guided by laser - 
+
+
+
 This is a carrom robot which uses IR sensing technique & Lasers to hit a coin.  
 
 3. Carrom robot number 3 - 
+
+![](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(1).png)
+
 This is a carrom robot made by students of IIT Bombay in the year 2016. This robot first takes a snapshot of the of the board before every move and detects the colour of the coins through image processing. By using algorithm it predicts the possible shots and selects best among them.
 
 References
