@@ -32,6 +32,7 @@
 * The robot should work for at least 2hrs.
 
 ## _OBJECTIVES_
+* 
 * Portable.
 * Attached to board.
 * Work on battery.
@@ -45,7 +46,8 @@
 ## _**Functions**_
 * It should be movable.
 * It should hold the striker.
-* It should control the force and direction.
+* It should control the force
+* It should control the direction.
 * It should take the inputs from the user.
 
 # Problem Definition
