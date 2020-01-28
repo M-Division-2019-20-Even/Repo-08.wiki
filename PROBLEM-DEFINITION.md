@@ -17,10 +17,7 @@
 * It should control the direction.
 * It should hold the Striker.
 * Take the input from the users.
-* Sense the colour of coins.
-* Calculate the distance from the striker to the pocket.
-* Capable of playing 1 vs 1 game.
-* Follow the rules of carrom game.
+
 
 ### 4. What should be the size of the robot?
 * It should be of height 2 feet.
