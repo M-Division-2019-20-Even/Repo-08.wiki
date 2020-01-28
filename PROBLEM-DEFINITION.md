@@ -1,4 +1,9 @@
-# Q&A
+## **Need statement : "Carrom robot"**
+## Designers : Anirudh Joshi, Uday Managuli, Kavya M, Rakshita Patil
+Client : 
+## Users : Carrom players
+
+## Q&A
 
 ### 1. What do you want the robot to do?
 * Automatic detection of carrom coins and play accordingly.
