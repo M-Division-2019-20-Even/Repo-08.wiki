@@ -1,6 +1,6 @@
 ## **Need statement : "Carrom robot"**
 ## Designers : Anirudh Joshi, Uday Managuli, Kavya M, Rakshita Patil
-Client : 
+## Client : 
 ## Users : Carrom players
 
 ## Q&A
