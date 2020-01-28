@@ -23,7 +23,7 @@
 * Follow the rules of carrom game.
 
 ### 4. What should be the size of the robot?
-* It should be of height 2 feet height.
+* It should be of height 2 feet.
 
 ### 5. What is the budget?
 * The budget should be less than Rs 4,000.
