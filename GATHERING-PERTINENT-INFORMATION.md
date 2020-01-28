@@ -38,7 +38,7 @@ To make the robot less of cost and stable, we can also use a technique of using 
 |3.|Arduino Mega 2560|It is a main component which is used to control the machine through code|
 |4.| DC motor| It is used to control the direction|
 |5.| Camera| It is used to detect the position of the coins, colours of the coins|
-|6.| Stepper motor| It is used to control the movement of the finger|
+|6.| Stepper motor| It is used to control the movement of the arm|
 |7.| Metal sheets| It used inside the coins so that the electromagnet can detect  it|
 |8.| LEDs| It is used to indicate whether the robot is in ON state or OFF state|
 |9.| Actuator| It is used to hit the striker|
