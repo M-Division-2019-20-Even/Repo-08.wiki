@@ -14,8 +14,7 @@
 ### 3. What features are required?
 * The robot should be movable.
 * The robot should control the force.
-* It should control the direction.
-* It should hold the Striker.
+* It should control the direction and force.
 * Take the input from the users.
 
 
