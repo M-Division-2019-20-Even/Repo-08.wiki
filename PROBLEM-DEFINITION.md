@@ -30,6 +30,7 @@
 
 ### 7. What should be the working duration of the robot?
 * The robot should work for at least 2hrs.
+ 
 
 ## _OBJECTIVES_
 * 
