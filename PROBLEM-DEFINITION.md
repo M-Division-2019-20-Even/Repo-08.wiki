@@ -34,7 +34,7 @@
  
 
 ## _OBJECTIVES_
-* 
+* Ease of use.
 * Portable.
 * Attached to board.
 * Work on battery.
