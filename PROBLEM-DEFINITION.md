@@ -14,6 +14,7 @@
 * The robot should be able to the force.
 * It should control the direction.
 * Take the input from the users.
+* It should alert the user after every hit.
 
 
 ### 3. What should be the size of the robot?
