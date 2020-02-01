@@ -1,5 +1,10 @@
 ## Function Tree
 
+![Function tree](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(7).png)
+
+
+## Function clustering
+
 
 
 
@@ -27,3 +32,11 @@
 |5.|Work on battery or electricity|4|
 
 ## PUGH chart
+
+|Sl.no|Objectives|Design 1|Design 2|Design 3|Design 4|
+|------|----------|--------|-------|--------|--------|
+|1.|Portable|
+|2.|Ease of use|
+|3.|User-friendly|
+|4.|Attached to board|
+|5.|Work on battery or electricity|
