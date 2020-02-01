@@ -51,6 +51,7 @@
 * It should be able to vary the force
 * It should control the direction.
 * It should take the inputs from the user.
+* It should alert the user after every hit.
 
 # Problem Definition
 The robot should be stable with objectives of _Portable, User-friendly and should work on battery and attached to the board_. The robot should work for **at least 2 hrs** and it **should be of height 2 feet** and **should cost less than Rs 4,000**. _**The robot should be able to move, vary the force , control the direction, hold the striker, take the inputs from the user**_. 
