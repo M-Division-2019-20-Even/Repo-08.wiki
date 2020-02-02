@@ -1,3 +1,5 @@
+# Conceptual Design
+
 ## Function Tree
 
 ![Function tree](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(7).png)
@@ -5,6 +7,13 @@
 
 ## Function clustering
 
+
+
+## Subsystems identified
+1. Striking Unit
+2. Sensing Unit
+3. Intermediate Unit
+4. Final Unit
 
 
 
@@ -35,8 +44,8 @@
 
 |Sl.no|Objectives|Design 1|Design 2|Design 3|Design 4|
 |------|----------|--------|-------|--------|--------|
-|1.|Portable|
-|2.|Ease of use|
-|3.|User-friendly|
-|4.|Attached to board|
-|5.|Work on battery or electricity|
+|1.|Portable||Datum|
+|2.|Ease of use||Datum|
+|3.|User-friendly||Datum|
+|4.|Attached to board||Datum|
+|5.|Work on battery or electricity||Datum|
