@@ -7,7 +7,7 @@
 
 ## Function clustering
 
-
+![Function clustering](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(9).png)
 
 ## Subsystems identified
 1. Striking Unit
