@@ -19,19 +19,7 @@
 
 ## Morphological Chart
 
-
-
-
-
-
-|Sl.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|------|----------|------------|----------|--------|----------|
-|1.|Striking|DC Motor|Servo Motor|Stepper Motor|Induction motor|
-|2.|Holding the Striker|Servo electric Gripper|Electromagnet|Robotic arm|hydraulic gripper|
-|3.|Movement|Slider|Wheels|Rack & Pinion|Accelerator|
-|4.|Detection|IR sensor|Proximity sensor|Ambient Light sensor|Ultrasonic sensor|
-|5.|User input|Voice Control|App inventor|Joystick|Keyboard|
-|6.|Alert the user|Buzzer|Speaker|LCD display|LED|
+![](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(12).png)
 
 # Concept Selection
 
