@@ -32,13 +32,13 @@
 
 ## Weightage to objective
 
-|Sl.no|Objectives|Weightages|
+|Sl.no|Objectives|Weightage|
 |------|-----------|----------|
-|1.|Ease of use|7|
-|2.|Portable|8|
+|1.|Portable|8| 
+|2.|Ease of use|7|
 |3.|User-friendly|5|
-|4.|Attached to board|2|
-|5.|Work on battery or electricity|4|
+|4.|Work on battery or electricity|4|
+|5.|Attached to board|2|
 
 ## PUGH chart
 
