@@ -25,6 +25,10 @@
 ### **Design 1**
 ![Design 1](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/IMG_20200203_194207.jpg)
 
+### **Design 2**
+
+![Design 2](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/IMG_20200203_195551__01.jpg)
+
 ## Weightage to objective
 
 |Sl.no|Objectives|Weightage|
@@ -39,11 +43,13 @@
 
 |Sl.no|Objectives|Weightages|Design 1|Design 2|Design 3|Design 4|
 |------|----------|--------|-------|--------|--------|-----------|
-|1.|Portable|8||Datum|
-|2.|Ease of use|7||Datum|
-|3.|User-friendly|5||Datum|
-|4.|Work on battery or electricity|4||Datum|
-|5.|Attached to board|2||Datum| 
-||+ Score|
-||- Score|
-||Total| 
+|1.|Portable|8|+|Datum|
+|2.|Ease of use|7|0|Datum|
+|3.|User-friendly|5|+|Datum|
+|4.|Work on battery or electricity|4|0|Datum|
+|5.|Attached to board|2|-|Datum| 
+||+ Score||13|
+||- Score||2|
+||Total||11|0|
+
+ 
