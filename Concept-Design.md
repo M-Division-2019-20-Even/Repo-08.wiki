@@ -35,10 +35,10 @@
 
 ## PUGH chart
 
-|Sl.no|Objectives|Design 1|Design 2|Design 3|Design 4|
-|------|----------|--------|-------|--------|--------|
-|1.|Portable||Datum|
-|2.|Ease of use||Datum|
-|3.|User-friendly||Datum|
-|4.|Attached to board||Datum|
-|5.|Work on battery or electricity||Datum|
+|Sl.no|Objectives|Weightages|Design 1|Design 2|Design 3|Design 4|
+|------|----------|--------|-------|--------|--------|-----------|
+|1.|Portable|8||Datum|
+|2.|Ease of use|7||Datum|
+|3.|User-friendly|5||Datum|
+|4.|Work on battery or electricity|4||Datum|
+|5.|Attached to board|2||Datum|  
