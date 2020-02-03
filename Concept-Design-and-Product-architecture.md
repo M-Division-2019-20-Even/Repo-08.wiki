@@ -37,7 +37,7 @@
 |1.|Portable|8| 
 |2.|Ease of use|7|
 |3.|User-friendly|5|
-|4.|Work on battery or electricity|4|
+|4.|Work on battery|4|
 |5.|Attached to board|2|
 
 ## PUGH chart
@@ -48,11 +48,11 @@
 |2.|Portable|8|+|Datum|
 |3.|Ease of use|7|0|Datum|
 |4.|User-friendly|5|+|Datum|
-|5.|Work on battery or electricity|4|0|Datum|
+|5.|Work on battery|4|+|Datum|
 |6.|Attached to board|2|-|Datum| 
-||+ Score||13|
+||+ Score||17|
 ||- Score||2|
-||Total||11|0|
+||Total||15|0|
 
 |Concepts|Objectives|Score given|Justification|
 |--------|----------|-----------|-------------|
@@ -60,6 +60,6 @@
 ||Portability|+|It is made of wheels and hence it is easily portable|
 ||Ease of use|0|As it is made of wheels it moves easily making it for easy usage|
 ||User-friendly|+|User can control it easily|
-||Work on battery or electricity|0|
+||Work on battery|+|As it is movable it has to work on battery|
 ||Attached to board|-|As it has wheels it is not possible to attach to board|
 |Concept 3|
