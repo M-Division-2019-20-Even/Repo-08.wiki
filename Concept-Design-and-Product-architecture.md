@@ -22,6 +22,8 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(13).png)
 
 # Concept Selection
+### **Design 1**
+![Design 1](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/IMG_20200203_194207.jpg)
 
 ## Weightage to objective
 
@@ -41,4 +43,7 @@
 |2.|Ease of use|7||Datum|
 |3.|User-friendly|5||Datum|
 |4.|Work on battery or electricity|4||Datum|
-|5.|Attached to board|2||Datum|  
+|5.|Attached to board|2||Datum| 
+||+ Score|
+||- Score|
+||Total| 
