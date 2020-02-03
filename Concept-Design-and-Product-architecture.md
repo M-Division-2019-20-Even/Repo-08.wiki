@@ -54,6 +54,8 @@
 ||- Score||2|
 ||Total||15|0|
 
+
+
 |Concepts|Objectives|Score given|Justification|
 |--------|----------|-----------|-------------|
 |Concept 1|Semi-automatic|0|It works with user input|
