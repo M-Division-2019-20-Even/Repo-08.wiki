@@ -33,6 +33,7 @@
 
 |Sl.no|Objectives|Weightage|
 |------|-----------|----------|
+|1.|Semi-automatic|9|
 |1.|Portable|8| 
 |2.|Ease of use|7|
 |3.|User-friendly|5|
@@ -43,13 +44,22 @@
 
 |Sl.no|Objectives|Weightages|Design 1|Design 2|Design 3|Design 4|
 |------|----------|--------|-------|--------|--------|-----------|
-|1.|Portable|8|+|Datum|
-|2.|Ease of use|7|0|Datum|
-|3.|User-friendly|5|+|Datum|
-|4.|Work on battery or electricity|4|0|Datum|
-|5.|Attached to board|2|-|Datum| 
+|1.|Semi-automatic|9|0|Datum|
+|2.|Portable|8|+|Datum|
+|3.|Ease of use|7|0|Datum|
+|4.|User-friendly|5|+|Datum|
+|5.|Work on battery or electricity|4|0|Datum|
+|6.|Attached to board|2|-|Datum| 
 ||+ Score||13|
 ||- Score||2|
 ||Total||11|0|
 
- 
+|Concepts|Objectives|Score given|Justification|
+|--------|----------|-----------|-------------|
+|Concept 1|Semi-automatic|0|It works with user input|
+||Portability|+|It is made of wheels and hence it is easily portable|
+||Ease of use|0|As it is made of wheels it moves easily making it for easy usage|
+||User-friendly|+|User can control it easily|
+||Work on battery or electricity|0|
+||Attached to board|-|As it has wheels it is not possible to attach to board|
+|Concept 3|
