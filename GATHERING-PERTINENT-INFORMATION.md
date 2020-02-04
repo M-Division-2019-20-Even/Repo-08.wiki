@@ -12,13 +12,13 @@ Robot is a mixture of electrical components and mechanical components which is u
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcShDy0sk9G4lcHkgIvQxkNN6mVGPkU-F-9BqVGy1iKMrAM52URA)
 
-This is a project made by a group of students in Singapore. This is a special type of robot which has a resemblance to a human being. This robot uses deep learning and artificial intelligence.
+This is a project made by a group of students in Singapore. This is a special type of robot which has a resemblance to a human being. This robot uses deep learning and artificial intelligence.First with its eyes i.e; Sensors it detects the position of coins and pocket then it moves it hands i.e; robotic arm and hits the coin using the striker.
 
 ### 2. A carrom robot number 2 - 
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(3).png)
 
-This is a carrom robot which uses IR sensing technique & Lasers to hit a coin.  
+This is a carrom robot which uses IR sensing technique & Lasers to hit a coin. Laser first detects the pocket and coins and try to align the coins with the pocket. After aligning the coins it holds the striker changes the direction according to detection of coins and hits the striker. 
 
 ### 3. Carrom robot number 3 - 
 
