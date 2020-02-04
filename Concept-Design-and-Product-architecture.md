@@ -46,7 +46,7 @@
 
 ### **Design 4**
 
-
+![Design 4](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Edited_design.jpg)
 
 ## Weightage to objective
 
