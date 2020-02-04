@@ -1,13 +1,23 @@
 # Conceptual Design
 
+## Establishing the functions
+1. Striking
+2. Holding the striker
+3. Vary the force
+4. Change the direction
+5. Pocket sensing
+6. Coins detection
+7. User input
+8. Alert the user
+
 ## Function Tree
 
-![Function tree](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(7).png)
+
 
 
 ## Function clustering
 
-![Function clustering](https://github.com/M-Division-2019-20-Even/Repo-08/blob/master/Screenshot%20(9).png)
+
 
 ## Subsystems identified
 1. Striking Unit
