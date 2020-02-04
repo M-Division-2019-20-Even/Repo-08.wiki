@@ -9,6 +9,7 @@
 6. Coins detection
 7. User input
 8. Alert the user
+9. Movement of robot
 
 ## Function Tree
 
