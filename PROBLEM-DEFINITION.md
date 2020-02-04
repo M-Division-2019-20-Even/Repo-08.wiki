@@ -5,7 +5,7 @@
 
 ## Q&A
 
-1. Should the robot be automatic or semi-automatic?
+### 1. Should the robot be automatic or semi-automatic?
 * It should be semi-automatic.i.e; it should take input from user.
 
 ### 1. Should the robot play on a carrom board of same size or different size?
