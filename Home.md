@@ -1,6 +1,6 @@
 Welcome to the Repo-08 wiki!
 
-|SL.NO|NAME|USN|ROLL_NO|Contact_NO.|Email_Id|
+|SL.nO|NAME|USN|ROLL_nO|Contact_nO.|Email_Id|
 |--|--|--|--|--|--|
 1.|Kavya.M|01fe19bcs165|1310|9611623405|01fe19bcs165@kletech.ac.in|
 2.|Rakshita.P|01fe19bec237|1361|8971122438|01fe19bec237@kletech.ac.in|
